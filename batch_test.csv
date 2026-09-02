@@ -1,0 +1,6 @@
+filename,verdict,ai_prob,svm_margin,sha256
+authentic_sample_1.jpg,DEEPFAKE / AI-GENERATED,78.72,0.3889,cfb1a0e1de0bf501510439a362c5b0e156adbd0c57856876c39fc7738e9028db
+authentic_sample_2.jpg,SUSPICIOUS,68.27,0.0185,4ed14c0de06574b63b85e6d79536908f75da6bce40a05fa9edc2e8d14763d218
+diffusion_ai_sample.jpg,DEEPFAKE / AI-GENERATED,90.72,0.8239,07ad7b415c641b937b8bfac26c94a771c9f26bfb4c394d0c1f8cc9099123c9c6
+faceswap_manipulated.jpg,DEEPFAKE / AI-GENERATED,86.32,0.6617,08e7913508b1ac938cb6ff087359cfb7333837ae7eb50ba7a262c98f1b8bae70
+gan_deepfake_sample.jpg,DEEPFAKE / AI-GENERATED,89.24,0.7872,215b9b5b9c9d4780646407d7d4b9ccc0ccf693baa60f877b512a91b0d29ffcad

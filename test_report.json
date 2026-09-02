@@ -1,0 +1,100 @@
+{
+  "risk_assessment": {
+    "verdict": "DEEPFAKE / AI-GENERATED",
+    "badge": "danger",
+    "ai_probability": 89.24,
+    "authentic_probability": 10.76,
+    "description": "High-confidence synthetic media detected. High-frequency GAN grid artifacts and unnatural neural smoothing.",
+    "margin_distance": 0.7872
+  },
+  "model_scores": {
+    "cnn_ai_probability": 89.1,
+    "svm_ai_probability": 89.36,
+    "cnn_weights_active": true,
+    "svm_model_active": true
+  },
+  "sub_artifacts": {
+    "gan_signature_score": 99.0,
+    "diffusion_smoothness_score": 100.0,
+    "splicing_compression_score": 4.9,
+    "chromatic_anomaly_score": 15.7
+  },
+  "spectral_diagnostics": {
+    "high_frequency_ratio": 0.3376,
+    "spectral_peak_anomalies": 4,
+    "radial_decay_sample": [
+      316.58,
+      259.74,
+      244.17,
+      238.17,
+      216.43,
+      218.76,
+      215.68,
+      206.7,
+      201.66,
+      196.33,
+      196.17,
+      188.58,
+      184.7,
+      184.17,
+      174.74,
+      172.98,
+      171.31,
+      166.63,
+      161.86,
+      159.67,
+      156.8,
+      152.94,
+      152.08,
+      149.03,
+      146.69,
+      144.99,
+      140.82,
+      140.99,
+      140.61,
+      138.09,
+      139.2,
+      134.82
+    ]
+  },
+  "forensic_details": {
+    "ela_metrics": {
+      "mean": 0.03348376974463463,
+      "std": 0.0323491171002388,
+      "kurtosis": -0.8442873954772949
+    },
+    "noise_metrics": {
+      "variance": 0.021874163299798965,
+      "skewness": 0.6652891039848328,
+      "kurtosis": -0.1802048683166504
+    },
+    "spectral_metrics": {
+      "high_freq_ratio": 0.33760799567320704,
+      "peak_anomalies": 4,
+      "spectral_energy_mean": 132.86705359351478,
+      "spectral_variance": 981.5298214013694
+    },
+    "color_metrics": {
+      "cb_variance": 589.685791015625,
+      "cr_variance": 809.206787109375,
+      "chroma_disparity": 0.15692484149598881,
+      "saturation_skewness": -0.4914887845516205,
+      "saturation_kurtosis": -0.8574943542480469
+    }
+  },
+  "metadata_audit": {
+    "raw_tags": {},
+    "has_camera_hardware": false,
+    "software": "",
+    "is_ai_tagged": false,
+    "metadata_intact": false
+  },
+  "cryptographic_proof": {
+    "sha256": "215b9b5b9c9d4780646407d7d4b9ccc0ccf693baa60f877b512a91b0d29ffcad",
+    "md5": "6babedd455d4d188aea487ae84fe6308",
+    "byte_size": 17467
+  },
+  "filename": "gan_deepfake_sample.jpg",
+  "timestamp": "2026-08-30T08:40:53.101765+00:00",
+  "engine_version": "VeritasShield v1.0.0 (CNN+SVM Dual-Domain)"
+}
